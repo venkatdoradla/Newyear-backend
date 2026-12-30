@@ -9,7 +9,7 @@ import java.util.Map;
 
 @RestController
 @RequestMapping("/api")
-@CrossOrigin(origins =  "https://newyear-frontend-git-main-venkat-5ad0.vercel.app/")
+@CrossOrigin(origins =  "https://newyear-frontend.vercel.app/")
 public class WishController {
 
     @Autowired
